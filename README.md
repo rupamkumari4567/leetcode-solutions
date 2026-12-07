@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0686-repeated-string-match) |
 | [0966-vowel-spellchecker](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0966-vowel-spellchecker) |
 | [1108-defanging-an-ip-address](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Trie
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0966-vowel-spellchecker](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0966-vowel-spellchecker) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Two Pointers
 |  |
 | ------- |
