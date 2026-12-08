@@ -1,19 +1,20 @@
 class Solution {
 public:
     vector<int> plusOne(vector<int>& digits) {
-        int p=digits.size();
-        int n=p-1;
-        while(n>=0){
-            if(digits[n]<9){
-                digits[n]+=1;
-                return digits;
-
-            }
-            digits[n]=0;
-            n--;
-            
+        int carry=1;
+        vector<int>answer(digits.size());
+        int i=digits.size()-1;
+        while(i>=0){
+            int sum=digits[i]+carry;
+            int digit=sum%10;
+            carry=sum/10;
+            answer[i]=digit;
+            i--;
         }
-        digits.insert(begin(digits), 1);
-        return digits;
+        if(carry!=0){
+            answer.insert(answer.begin(), carry);
+        }
+        return answer;
+        
     }
 };
