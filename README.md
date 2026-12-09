@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 | [0966-vowel-spellchecker](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0966-vowel-spellchecker) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0392-is-subsequence) |
 ## Math
 |  |
@@ -113,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
