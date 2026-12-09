@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 | [0966-vowel-spellchecker](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0966-vowel-spellchecker) |
 ## String
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0389-find-the-difference) |
@@ -68,11 +70,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Dynamic Programming
 |  |
@@ -82,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0412-fizz-buzz) |
 ## Backtracking
@@ -104,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0412-fizz-buzz) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
