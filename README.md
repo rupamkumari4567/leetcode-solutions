@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0966-vowel-spellchecker](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0966-vowel-spellchecker) |
 ## String
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0283-move-zeroes](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/rupamkumari4567/leetcode-solutions/tree/master/0392-is-subsequence) |
 ## Counting
